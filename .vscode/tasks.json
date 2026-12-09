@@ -1,0 +1,17 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Open campus game",
+			"type": "shell",
+			"command": "powershell.exe",
+			"args": [
+				"-NoProfile",
+				"-Command",
+				"Start-Process -FilePath '${workspaceFolder}\\public\\index.html'"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		}
+	]
+}
